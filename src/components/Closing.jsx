@@ -66,6 +66,7 @@ export function Footer() {
       <div className="wrap footer__base">
         <p>{fill(T.copyright, { name: PROPERTY.name })}</p>
         <p>{T.bestRateNote}</p>
+        <p className="footer__credit">Designed &amp; Developed by <a href="https://innspiremedia.com" target="_blank" rel="noopener noreferrer">Innspire Media</a></p>
       </div>
     </footer>
   );
